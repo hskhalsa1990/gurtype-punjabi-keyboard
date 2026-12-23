@@ -1,0 +1,40 @@
+<!doctype html><html lang="pa"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>GurType</title>
+<meta name="claude:search" content="A Punjabi Gurmukhi web keyboard with autocorrect, Roman typing, typing practice and AI writing tools for grammar, tone, translation, summaries and reply ideas.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>GurType ਪੰਜਾਬੀ ਕੀਬੋਰਡ</h1><span><button id="lang">हिंदी</button><button id="theme">🌓</button></span></header>
+<input id="roman" placeholder="Roman: pMjaabee → ਪੰਜਾਬੀ (Enter)" autocapitalize="off" autocorrect="off" spellcheck="false">
+<p id="preview"></p>
+<textarea id="text" rows="4" placeholder="ਇੱਥੇ ਲਿਖੋ…"></textarea>
+<div id="suggest"></div>
+<nav><button id="goKeys">⌨️ ਕੀਬੋਰਡ</button><button id="goAi">✨ AI</button><button id="goPractice">🎯 ਅਭਿਆਸ</button><button id="goNotes">📒 ਨੋਟ</button></nav>
+<div id="tabKeys"><div id="keys"></div>
+<p><button id="delWord">⌦ ਸ਼ਬਦ ਮਿਟਾਓ</button><button id="undo">↩️ Undo</button><button id="clear">🗑️ ਸਾਫ਼</button><button id="speak">🔊 ਸੁਣੋ</button><button id="copy">📋 ਕਾਪੀ</button><button id="learn">➕ ਸ਼ਬਦ ਸਿਖਾਓ</button></p>
+<p id="info"></p>
+<details><summary>🧰 ਹੋਰ ਸੰਦ</summary>
+<p><button id="share">📤 ਸਾਂਝਾ</button><button id="download">💾 ਡਾਊਨਲੋਡ</button><button id="smaller" aria-label="ਅੱਖਰ ਛੋਟੇ">A−</button><button id="bigger" aria-label="ਅੱਖਰ ਵੱਡੇ">A+</button></p>
+<button id="check">🔍 ਸਪੈਲਿੰਗ ਜਾਂਚ</button><div id="spell"></div>
+<p><button id="card">🖼️ ਤਸਵੀਰ ਕਾਰਡ</button></p></details>
+<details><summary>⚙️ ਸੈਟਿੰਗਾਂ</summary><p><label><input id="buzz" type="checkbox" style="width:auto"> ਬਟਨ ਦਬਾਉਣ 'ਤੇ ਕੰਬਣੀ (ਸਹਿਯੋਗੀ ਫ਼ੋਨਾਂ 'ਤੇ)</label></p><button id="forget">ਸਿੱਖੇ ਸ਼ਬਦ ਹਟਾਓ</button></details>
+<details><summary>📚 ਆਪਣੀ ਲਿਖਤ ਤੋਂ ਸਿਖਾਓ</summary><p><label>.txt ਫ਼ਾਈਲ ਚੁਣੋ <input id="corpus" type="file" accept=".txt,text/plain"></label></p><p id="learnStatus"></p></details>
+<details><summary>💬 ਤਿਆਰ ਵਾਕ</summary><div id="phrases"></div></details>
+<details><summary>🔁 ਲੱਭੋ ਅਤੇ ਬਦਲੋ</summary><input id="find" placeholder="ਲੱਭੋ"><input id="swap" placeholder="ਨਾਲ ਬਦਲੋ"><button id="replace">ਸਭ ਬਦਲੋ</button></details>
+</div>
+<section id="tabAi"><h2>✨ AI ਸਹਾਇਕ</h2>
+<div id="ai"></div>
+<input id="custom" placeholder="ਆਪਣੀ ਹਦਾਇਤ: ਜਿਵੇਂ ਇਸ ਨੂੰ ਛੋਟਾ ਕਰੋ"><button id="run">ਚਲਾਓ</button>
+<p><button id="voice">🎤 ਬੋਲ ਕੇ ਲਿਖੋ</button></p>
+<p id="aiStatus"></p><div id="aiOut"></div>
+<button id="use" hidden>ਲਿਖਤ ਵਿੱਚ ਵਰਤੋ</button>
+<h3>🗣️ ਇੰਟਰਪ੍ਰੇਟਰ</h3>
+<input id="said" placeholder="ਲਿਖੋ, ਜਾਂ ਖਾਲੀ ਛੱਡ ਕੇ ਬਟਨ ਦਬਾ ਕੇ ਬੋਲੋ">
+<button id="paEn">ਪੰਜਾਬੀ → English</button><button id="enPa">English → ਪੰਜਾਬੀ</button><p id="heard"></p>
+<h3>📷 ਫੋਟੋ</h3><input id="photo" type="file" accept="image/*">
+<button id="ocr">ਲਿਖਤ ਕੱਢੋ</button><button id="explain">ਸਮਝਾਓ</button>
+<h3>🔎 ਵੈੱਬ ਖੋਜ</h3><input id="query" placeholder="ਸਵਾਲ ਲਿਖੋ"><button id="search">ਖੋਜੋ</button><div id="sources"></div>
+<small>AI ਬਟਨ ਦਬਾਉਣ 'ਤੇ ਤੁਹਾਡੀ ਲਿਖਤ Claude ਨੂੰ ਭੇਜੀ ਜਾਂਦੀ ਹੈ।</small></section>
+<details><summary>ਰੋਮਨ ਮਦਦ</summary><p>aa ਾ · i ਿ · ee ੀ · u ੁ · oo ੂ · e ੇ · ai ੈ · o ੋ · au ੌ · M ੰ · ~ ਂ · ^ ੱ · T ਟ · D ਡ · N ਣ · R ੜ</p></details>
+<div id="tabPractice"><h2>ਟਾਈਪਿੰਗ ਅਭਿਆਸ</h2><p id="target"></p><input id="practice"><p id="score"></p><button id="next">ਅਗਲਾ ਵਾਕ</button></div>
+<div id="tabNotes"><h2>ਮੇਰੇ ਨੋਟ</h2><button id="keep">ਮੌਜੂਦਾ ਲਿਖਤ ਸੇਵ ਕਰੋ</button><div id="notes"></div>
+<p><button id="backup">⬇️ ਬੈਕਅੱਪ</button></p><label>ਬੈਕਅੱਪ ਵਾਪਸ ਲਿਆਓ <input id="restore" type="file" accept=".json,application/json"></label><p id="noteStatus"></p></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>
